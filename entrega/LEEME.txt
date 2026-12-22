@@ -1,0 +1,9 @@
+MAREA — Estudio de imagen local
+
+1. Abre Marea.html en un navegador moderno (Chrome, Edge, Firefox o Safari).
+2. Arrastra una o varias imágenes o pulsa «Elegir imágenes».
+3. Ajusta el tamaño, el enfoque y el formato. Pulsa el botón principal.
+4. Compara antes y después y descarga cada imagen o todo el lote en ZIP.
+
+La app funciona sin conexión y no sube tus imágenes a ningún servidor.
+Las imágenes de ejemplo están en la carpeta ejemplos/.
